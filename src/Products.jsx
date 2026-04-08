@@ -31,13 +31,19 @@ function Products() {
               className="h-40 mx-auto object-contain mb-4 hover:scale-110"
             />
 
-            <h2 className="text-lg font-semibold mb-2 line-clamp-2">
+            <h2 className="text-lg font-semibold text-center  mb-2 line-clamp-2">
               {item.title}
             </h2>
 
             <p className="text-blue-600 font-bold text-lg text-center">
               ₹{item.price}
             </p>
+             <button className="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 mx-7 rounded">
+              Add to Cart
+              </button>
+              <button className="bg-green-500 hover:bg-green-700 text-white font-bold py-2 px-4 mx-7  mt-5  rounded">
+                Buy Now
+              </button>
           </div>
         ))}
       </div>
